@@ -86,4 +86,11 @@ Maintainers refresh this page with `./gradlew :micronaut-platform:updatePlatform
 |`reactor-bom` |Version alias |Version regression |5.0.x |Reactor dependency management is provided by module BOMs in Platform 5. |Import the Micronaut module BOM that manages Reactor, or declare the Reactor BOM directly if required.
 |`reactor-netty` |Version alias |Removed |5.0.x |`reactor-netty-http` was removed by Micronaut R2DBC upstream changes. |Use the Reactor Netty coordinates managed by current Micronaut modules, or declare a direct version if required.
 |`rxjava2` |Version alias |Removed |5.0.x |RxJava 2 support was removed in Micronaut 5.0.0. |Migrate to Reactor, RxJava 3, or declare legacy RxJava 2 artifacts directly if your application still requires them.
+|`apache-httpcomponents-httpclient5` |Library alias |Library regression |5.3.x |Alias no longer exposed by imported Micronaut module BOMs in Platform 5.3. |Declare the dependency version directly if your build still needs it.
+|`jackson3-core` |Library alias |Library regression |5.3.x |Alias no longer exposed by imported Micronaut module BOMs in Platform 5.3. |Declare the dependency version directly if your build still needs it.
+|`jackson3-databind` |Library alias |Library regression |5.3.x |Alias no longer exposed by imported Micronaut module BOMs in Platform 5.3. |Declare the dependency version directly if your build still needs it.
+|`json-schema-validator` |Library alias |Library regression |5.3.x |Alias no longer exposed by imported Micronaut module BOMs in Platform 5.3. |Declare the dependency version directly if your build still needs it.
+|`apache-httpcomponents-httpclient5` |Version alias |Version regression |5.3.x |Alias no longer exposed by imported Micronaut module BOMs in Platform 5.3. |Declare the dependency version directly if your build still needs it.
+|`jackson3` |Version alias |Version regression |5.3.x |Alias no longer exposed by imported Micronaut module BOMs in Platform 5.3. |Declare the dependency version directly if your build still needs it.
+|`json-schema-validator` |Version alias |Version regression |5.3.x |Alias no longer exposed by imported Micronaut module BOMs in Platform 5.3. |Declare the dependency version directly if your build still needs it.
 |===

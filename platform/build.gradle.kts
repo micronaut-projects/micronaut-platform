@@ -173,6 +173,19 @@ micronautBom {
                 "neo4j-harness",
             )
         }
+        "aliases no longer exposed by imported module BOMs in 5.3.0".apply {
+            acceptedVersionRegressions.addAll(
+                "json-schema-validator",
+                "jackson3",
+                "apache-httpcomponents-httpclient5"
+            )
+            acceptedLibraryRegressions.addAll(
+                "json-schema-validator",
+                "apache-httpcomponents-httpclient5",
+                "jackson3-core",
+                "jackson3-databind"
+            )
+        }
 
 
         "microstream was removed in Micronaut 5.0.0".apply {
